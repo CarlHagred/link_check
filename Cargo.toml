@@ -1,0 +1,9 @@
+[package]
+name = "link_check"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = "0.13.3"
+scraper = "0.26.0"
